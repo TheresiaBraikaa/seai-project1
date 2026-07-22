@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Ophilia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="../index.html" class="logo">Ophilia</a>
+      <a href="../index.html" class="btn nav-cta">Back to Home</a>
+    </nav>
+  </header>
+
+  <section class="menu">
+    <div class="section-heading">
+      <p class="eyebrow">Our Menu</p>
+      <h2>From Our Kitchen</h2>
+    </div>
+
+    <div class="menu-tab-buttons">
+      <button class="menu-tab-btn active" data-category="italian">Italian Selection</button>
+      <button class="menu-tab-btn" data-category="lebanese">Lebanese Selection</button>
+    </div>
+
+    <div class="menu-tabs">
+      <div class="menu-column" id="italian-menu">
+        <ul class="menu-list">
+          <li>
+            <div class="menu-item-header"><span>Truffle Tagliatelle</span><span class="price">$22</span></div>
+            <p>Fresh egg pasta, black truffle cream, aged parmesan</p>
+          </li>
+          <li>
+            <div class="menu-item-header"><span>Margherita Napoletana</span><span class="price">$16</span></div>
+            <p>San Marzano tomato, fior di latte, basil, wood-fired crust</p>
+          </li>
+          <li>
+            <div class="menu-item-header"><span>Osso Buco alla Milanese</span><span class="price">$28</span></div>
+            <p>Braised veal shank, saffron risotto, gremolata</p>
+          </li>
+          <li>
+            <div class="menu-item-header"><span>Burrata Caprese</span><span class="price">$14</span></div>
+            <p>Creamy burrata, heirloom tomatoes, basil oil</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-column" id="lebanese-menu" hidden>
+        <ul class="menu-list">
+          <li>
+            <div class="menu-item-header"><span>Mixed Mezze Platter</span><span class="price">$18</span></div>
+            <p>Hummus, moutabal, tabbouleh, warak enab, fresh pita</p>
+          </li>
+          <li>
+            <div class="menu-item-header"><span>Mixed Grill Ophilia</span><span class="price">$26</span></div>
+            <p>Kafta, shish taouk, lamb kebab, garlic toum</p>
+          </li>
+          <li>
+            <div class="menu-item-header"><span>Fattoush Salad</span><span class="price">$12</span></div>
+            <p>Crisp greens, sumac, pomegranate molasses, toasted bread</p>
+          </li>
+          <li>
+            <div class="menu-item-header"><span>Sayadieh</span><span class="price">$24</span></div>
+            <p>Spiced fish over caramelized onion rice, tahini sauce</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; 2026 Ophilia Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/menu.js"></script>
+</body>
+</html>

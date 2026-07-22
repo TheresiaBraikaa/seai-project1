@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve a Table | Ophilia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+    <header class="site-header">
+    <nav class="navbar">
+      <a href="../index.html" class="logo">Ophilia</a>
+      <a href="../index.html" class="btn nav-cta">Back to Home</a>
+    </nav>
+  </header>
+
+  <section class="reserve">
+    <div class="reserve-card">
+      <div class="section-heading light">
+        <p class="eyebrow">Reserve</p>
+        <h2>Book Your Table</h2>
+      </div>
+
+      <p class="reserve-tablespot-link">
+        Want to pick your seating first? <a href="tablespot.html">Choose your table experience</a>
+      </p>
+
+      <form class="reserve-form" id="reserveForm">
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required />
+          <input type="tel" placeholder="Phone Number" required />
+        </div>
+        <div class="form-row">
+          <input type="date" required />
+          <input type="time" required />
+        </div>
+        <div class="form-row guest-row">
+          <span class="guest-label">Guests</span>
+          <div class="guest-counter">
+            <button type="button" id="decreaseGuests" class="counter-btn">&minus;</button>
+            <span id="guestCount">1</span>
+            <button type="button" id="increaseGuests" class="counter-btn">+</button>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Confirm Reservation</button>
+      </form>
+
+      <p class="reserve-success" id="reserveSuccess" hidden>
+        Thank you. Your table request for <span id="confirmedGuests"></span> guest(s) has been received, and we'll call to confirm shortly.
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; 2026 Ophilia Restaurant. All rights reserved.</p>
+  </footer>
+  <script src="../js/helper.js"></script>
+  <script src="../js/reservation.js"></script>
+</body>
+</html>

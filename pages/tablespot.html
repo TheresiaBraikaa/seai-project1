@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choose Your Table | Ophilia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="../index.html" class="logo">Ophilia</a>
+      <a href="../index.html" class="btn nav-cta">Back to Home</a>
+    </nav>
+  </header>
+
+  <section class="tablespot-section">
+    <div class="section-heading light">
+      <p class="eyebrow">Personalize</p>
+      <h2>Choose Your Table Experience</h2>
+    </div>
+
+    <div class="tablespot-group">
+      <h3>Dinner Mood</h3>
+      <div class="tablespot-options">
+        <button type="button" class="tablespot-btn active" data-mood="family">Family Corner</button>
+        <button type="button" class="tablespot-btn" data-mood="kids">Kids Corner</button>
+        <button type="button" class="tablespot-btn" data-mood="couples">Couples Corner</button>
+      </div>
+    </div>
+
+    <div class="tablespot-group">
+      <h3>Table Spot</h3>
+      <div class="tablespot-options">
+        <button type="button" class="tablespot-btn active" data-spot="indoor">Indoor</button>
+        <button type="button" class="tablespot-btn" data-spot="outdoor">Outdoor</button>
+      </div>
+    </div>
+
+    <p class="tablespot-summary">
+      You selected: <strong id="selectedMood">Family Corner</strong>, <strong id="selectedSpot">Indoor</strong> seating.
+    </p>
+
+    <a href="reservation.html" class="btn btn-primary full-width">Continue to Reservation</a>
+  </section>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; 2026 Ophilia Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/helper.js"></script>
+  <script src="../js/tablespot.js"></script>
+</body>
+</html>

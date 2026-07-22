@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In | Ophilia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="../index.html" class="logo">Ophilia</a>
+      <a href="../index.html" class="btn nav-cta">Back to Home</a>
+    </nav>
+  </header>
+
+  <section class="auth-section">
+    <div class="auth-card">
+      <div class="section-heading light">
+        <p class="eyebrow">Welcome Back</p>
+        <h2>Log In to Your Account</h2>
+      </div>
+
+      <form class="auth-form" id="loginForm">
+        <div class="form-row">
+          <input type="email" id="loginEmail" placeholder="Email Address" required />
+        </div>
+        <div class="form-row">
+          <input type="password" id="loginPassword" placeholder="Password" required />
+        </div>
+        <p class="auth-error" id="loginError" hidden></p>
+        <button type="submit" class="btn btn-primary full-width">Log In</button>
+      </form>
+
+      <p class="auth-switch">Don't have an account? <a href="signup.html">Sign up</a></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="copyright">&copy; 2026 Ophilia Restaurant. All rights reserved.</p>
+  </footer>
+<script src="../js/helper.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>
